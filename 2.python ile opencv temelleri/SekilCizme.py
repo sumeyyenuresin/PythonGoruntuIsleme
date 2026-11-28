@@ -1,12 +1,12 @@
 import numpy as np
 import cv2
 import matplotlib.pyplot as plt
-%matplotlib inline 
+# %matplotlib inline  (Jupyter komutu; .py dosyasında çalışmaz)
 
-img cv2.imread('kopek.jpg')
+img = cv2.imread('kopek.jpg')
 plt.imshow(img)
 
-img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR)
+img_rgb = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
 plt.imshow(img_rgb)
 
 #resim kopyalama
