@@ -1,7 +1,7 @@
 import numpy as np
 import cv2
 import matplotlib.pyplot as plt
-%matplotlib inline
+# %matplotlib inline  (Jupyter komutu; .py dosyasında çalışmaz)
 
 # 1. Çizim için bir tuval (boş görüntü) oluşturma
 # 500x500 boyutunda, 3 kanallı (renkli) ve beyaz renkli (255) bir NumPy dizisi oluştur.
